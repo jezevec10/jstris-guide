@@ -7,51 +7,62 @@
 
 为了让各位与歪果仁进行英语交流时减少障碍，保留了部分常用英语词汇。
 
-对这篇导航进行完善？[请进群](https://jq.qq.com/?_wv=1027&k=58mxfPJ)进行交流！
+对这篇导航进行完善？我们欢迎你加入俄罗斯方块·研究社区进行交流！
+
+- QQ 群
+  - 764916351：俄罗斯方块·[研◇究]
+  - 863282838：俄罗斯方块·[探ｅ索]
+  - 762189914：俄罗斯方块·[联🏆赛]
+- Discord 服务器
+  - [fz6w2UNssA](https://discord.com/invite/fz6w2UNssA)：Tetris Study 俄罗斯方块研究
 
 - - -
 
 
 ## **目录-Table of Contents**
 
-- [总览-Overview](#总览-overview)
-- [多人游戏-Multiplayer](#多人游戏-multiplayer)
-  - [默认房-Default Room](#默认房-default-room)
-  - [机器人房-Bot Room](#机器人房-bot-room)
-  - [单挑房-1v1 Room](#单挑房-1v1-room)
-  - [慢速房-Slow Room](#慢速房-slow-room)
-  - [地图房-Map Room](#地图房-map-room)
-- [单人游戏-Singleplayer](#单人游戏-singleplayer)
-  - [竞速模式-Sprint](#竞速模式-sprint)
-  - [挖掘竞速-Cheese Race](#挖掘竞速-cheese-race)
-  - [限时极限-Ultra](#限时极限-ultra)
-  - [生存模式-Survival](#生存模式-survival)
-  - [地图-Maps](#地图-maps)
-  - [20TSD/T2](#20tsdt2)
-  - [全清模式-PC mode](#全清模式-pc-mode)
-- [系统设置-Configuration](#系统设置-configuration)
-  - [攻击连击表-Attack and Combo table](#攻击连击表-attack-and-combo-table)
-  - [垃圾行分配方式-Garbage Distribution](#垃圾行分配方式-garbage-distribution)
-  - [垃圾行抵消-Garbage Blocking](#垃圾行抵消-garbage-blocking)  
-  - [方块组-Blocks](#方块组-blocks)
-  - [序列生成器-Randomizer](#序列生成器-randomizer)
-  - [预览数-Previews](#预览数-previews)
-  - [实心垃圾行-Solid Garbage](#实心垃圾行-solid-garbage)
-  - [锁定延迟-Lock Delay](#锁定延迟-lock-delay)
-  - [消行延迟-Clear Delay](#消行延迟-clear-delay)
-  - [垃圾行生效延迟-Garbage Delay](#垃圾行生效延迟-garbage-delay)
-  - [重力等级-Gravity lvl](#重力等级-gravity-lvl)
-  - [垃圾行混乱度-Messiness](#垃圾行混乱度-messiness)
-  - [配置预设-Configuration presets](#配置预设-configuration-presets)
-  - [模式-Mode](#模式-mode)
-- [常见问题解答 FAQ-Frequently Asked Questions](#常见问题解答-faq)
-  - [Q: 我能在私房或者自定义房间使用bot吗？](#q-我能在私房或者自定义房间使用bot吗)
-  - [Q: 游戏结果当中的各种英文……都是啥？](#q-游戏结果当中的各种英文都是啥)
-  - [Q: 加速（器）怎么弄?自动加速延迟 (DAS) ?自动重复间隔 (ARR) ?](#q-加速器怎么弄自动加速延迟das自动重复间隔arr)
-  - [Q: 操作最优化？多余操作？finesse？](#q-操作最优化多余操作finesse)
-  - [Q: 我能建立私房(private room)吗？](#q-我能建立私房-private-room-吗)
-  - [Q: 我可以离线玩Jstris吗？](#q-我可以离线玩jstris吗)
-- [附加信息-Additional Information](#附加信息-additional-information)
+- [Jstris 导航-游戏指南-Jstris Guide](#jstris-导航-游戏指南-jstris-guide)
+  - [写在最前：](#写在最前)
+  - [**目录-Table of Contents**](#目录-table-of-contents)
+  - [总览-Overview](#总览-overview)
+  - [键位控制-Controls](#键位控制-controls)
+  - [多人游戏-Multiplayer](#多人游戏-multiplayer)
+    - [默认房-Default Room](#默认房-default-room)
+    - [机器人房-Bot Room](#机器人房-bot-room)
+    - [单挑房-1v1 Room](#单挑房-1v1-room)
+    - [慢速房-Slow Room](#慢速房-slow-room)
+    - [地图房-Map Room](#地图房-map-room)
+  - [单人游戏-Singleplayer](#单人游戏-singleplayer)
+    - [竞速模式-Sprint](#竞速模式-sprint)
+    - [挖掘竞速-Cheese Race](#挖掘竞速-cheese-race)
+    - [限时极限-Ultra](#限时极限-ultra)
+    - [生存模式-Survival](#生存模式-survival)
+    - [地图-Maps](#地图-maps)
+    - [20TSD/T2](#20tsdt2)
+    - [全清模式-PC mode](#全清模式-pc-mode)
+  - [系统设置-Configuration](#系统设置-configuration)
+    - [攻击连击表-Attack and Combo table](#攻击连击表-attack-and-combo-table)
+    - [垃圾行分配方式-Garbage Distribution](#垃圾行分配方式-garbage-distribution)
+    - [垃圾行抵消-Garbage Blocking](#垃圾行抵消-garbage-blocking)
+    - [方块组-Blocks](#方块组-blocks)
+    - [序列生成器-Randomizer](#序列生成器-randomizer)
+    - [预览数-Previews](#预览数-previews)
+    - [锁定延迟-Lock Delay](#锁定延迟-lock-delay)
+    - [实心垃圾行-Solid Garbage](#实心垃圾行-solid-garbage)
+    - [消行延迟-Clear Delay](#消行延迟-clear-delay)
+    - [重力等级-Gravity lvl](#重力等级-gravity-lvl)
+    - [垃圾行生效延迟-Garbage Delay](#垃圾行生效延迟-garbage-delay)
+    - [垃圾行混乱度-Messiness](#垃圾行混乱度-messiness)
+    - [配置预设-Configuration presets](#配置预设-configuration-presets)
+    - [模式-Mode](#模式-mode)
+  - [常见问题解答 FAQ](#常见问题解答-faq)
+    - [Q: 我能在私房或者自定义房间使用bot吗？](#q-我能在私房或者自定义房间使用bot吗)
+    - [Q: 游戏结果当中的各种英文……都是啥?](#q-游戏结果当中的各种英文都是啥)
+    - [Q: 加速（器）怎么弄？自动加速延迟(DAS)？自动重复间隔(ARR)？](#q-加速器怎么弄自动加速延迟das自动重复间隔arr)
+    - [Q: 操作最优化？多余操作？finesse？](#q-操作最优化多余操作finesse)
+    - [Q: 我能建立私房 (private room) 吗？](#q-我能建立私房-private-room-吗)
+    - [Q: 我可以离线玩Jstris吗？](#q-我可以离线玩jstris吗)
+  - [附加信息-Additional Information](#附加信息-additional-information)
 
 - - -
 
