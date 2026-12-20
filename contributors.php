@@ -40,7 +40,7 @@ return [
         ],
         "zh" => [
             "version" => '1.4.1',
-            "translators" => 'teatube'
+            "translators" => 'teatube, xb2002b'
         ],
         "zh-tw" => [
             "version" => '1.5.0',
